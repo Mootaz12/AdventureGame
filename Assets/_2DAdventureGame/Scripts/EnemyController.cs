@@ -6,6 +6,7 @@ public class EnemyController : MonoBehaviour
     public float speed;
     public bool vertical;
     public float changeTime = 3.0f;
+    public ParticleSystem smokeParticleEffect;
 
     // Private variables
     Rigidbody2D rigidbody2d;
@@ -78,6 +79,7 @@ public class EnemyController : MonoBehaviour
         broken = false;
         rigidbody2d.simulated = false;
         animator.SetTrigger("Fixed");
+        smokeParticleEffect.Stop();
         audioSource.Stop();
     }
 }
