@@ -180,6 +180,24 @@ MonoBehaviour:
       m_Flags: 0
     m_Flags: 0
     m_Priority: 0
+  TalkAction:
+    m_Name: Talk Action
+    m_Type: 1
+    m_ExpectedControlType: 
+    m_Id: 0cba6579-8a68-414f-a3d3-82232c091016
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings:
+    - m_Name: 
+      m_Id: a86d38ec-0136-4580-be2b-aa3618935f73
+      m_Path: <Keyboard>/x
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Talk Action
+      m_Flags: 0
+    m_Flags: 0
+    m_Priority: 0
 --- !u!50 &2277929200718862219
 Rigidbody2D:
   serializedVersion: 5
