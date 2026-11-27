@@ -10,6 +10,7 @@ public class EnemyController : MonoBehaviour
     // Private variables
     Rigidbody2D rigidbody2d;
     Animator animator;
+    AudioSource audioSource;
     float timer;
     int direction = 1;
     bool broken = true;
@@ -20,6 +21,7 @@ public class EnemyController : MonoBehaviour
     {
         rigidbody2d = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+        audioSource = GetComponent<AudioSource>();
         timer = changeTime;
     }
 
@@ -76,5 +78,6 @@ public class EnemyController : MonoBehaviour
         broken = false;
         rigidbody2d.simulated = false;
         animator.SetTrigger("Fixed");
+        audioSource.Stop();
     }
 }
