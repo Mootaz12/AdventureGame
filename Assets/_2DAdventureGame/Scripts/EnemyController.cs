@@ -13,6 +13,7 @@ public class EnemyController : MonoBehaviour
     float timer;
     int direction = 1;
     bool broken = true;
+    public bool isBroken { get { return broken; } }
 
     // Start is called before the first frame update
     void Start()
