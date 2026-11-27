@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 2277929200718862219}
   - component: {fileID: 5521925279648785803}
   - component: {fileID: 3029484161370438228}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PlayerCharacter
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -161,6 +161,25 @@ MonoBehaviour:
   speed: 3
   maxHealth: 5
   timeInvincible: 2
+  projectilePrefab: {fileID: 4645124160445474862, guid: e71d376c60e0e46718837c6bb082dec2, type: 3}
+  LaunchAction:
+    m_Name: Launch Action
+    m_Type: 1
+    m_ExpectedControlType: 
+    m_Id: f239c0af-d18d-4a65-b5a4-7c5022b7752b
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings:
+    - m_Name: 
+      m_Id: 18e6d892-da5b-492d-9ba8-745303bf4410
+      m_Path: <Keyboard>/c
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Launch Action
+      m_Flags: 0
+    m_Flags: 0
+    m_Priority: 0
 --- !u!50 &2277929200718862219
 Rigidbody2D:
   serializedVersion: 5
