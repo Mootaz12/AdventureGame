@@ -1,0 +1,5 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="CounterBackground" picking-mode="Ignore" style="width: 100%; height: 100%; justify-content: center; align-items: center; background-image: url(&quot;project://database/Assets/_2DAdventureGame/Art/UICounterBar.png&quot;); -unity-background-scale-mode: scale-to-fit;">
+        <ui:Label name="CounterLabel" text="0 / 0" picking-mode="Ignore" style="font-size: 48px; color: rgb(255, 255, 255); -unity-font-style: bold; -unity-text-align: middle-center;" />
+    </ui:VisualElement>
+</ui:UXML>

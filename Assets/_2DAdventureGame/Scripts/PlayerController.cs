@@ -1,8 +1,11 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
+    public event Action OnTalkedToNPC;
+
     // Variables related to player character movement
     public InputAction MoveAction;
     Rigidbody2D rigidbody2d;
@@ -138,7 +141,8 @@ public class PlayerController : MonoBehaviour
     {
         if (TalkAction.WasPressedThisFrame())
         {
-            UIHandler.instance.DisplayDialogue();
+            OnTalkedToNPC?.Invoke();
+            //UIHandler.instance.DisplayDialogue();
         }
     }
 }

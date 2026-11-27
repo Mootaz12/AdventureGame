@@ -1,7 +1,10 @@
+using System;
 using UnityEngine;
 
 public class EnemyController : MonoBehaviour
 {
+    public event Action OnFixed;
+
     // Public variables
     public float speed;
     public bool vertical;
@@ -81,5 +84,6 @@ public class EnemyController : MonoBehaviour
         animator.SetTrigger("Fixed");
         smokeParticleEffect.Stop();
         audioSource.Stop();
+        OnFixed?.Invoke();
     }
 }

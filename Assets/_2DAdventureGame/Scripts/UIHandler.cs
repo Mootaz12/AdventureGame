@@ -15,6 +15,9 @@ public class UIHandler : MonoBehaviour
     private VisualElement m_WinScreen;
     private VisualElement m_LoseScreen;
 
+    // Robot counter variables
+    private Label m_RobotCounter;
+
     // Awake is called when the script instance is being loaded (in this situation, when the game scene loads)
     private void Awake()
     {
@@ -34,6 +37,8 @@ public class UIHandler : MonoBehaviour
 
         m_LoseScreen = uiDocument.rootVisualElement.Q<VisualElement>("LoseScreenContainer");
         m_WinScreen = uiDocument.rootVisualElement.Q<VisualElement>("WinScreenContainer");
+
+        m_RobotCounter = uiDocument.rootVisualElement.Q<Label>("CounterLabel");
     }
 
     private void Update()
@@ -67,5 +72,10 @@ public class UIHandler : MonoBehaviour
     public void DisplayLoseScreen()
     {
         m_LoseScreen.style.opacity = 1.0f;
+    }
+
+    public void SetCounter(int current, int enemies)
+    {
+        m_RobotCounter.text = $"{current} / {enemies}";
     }
 }
