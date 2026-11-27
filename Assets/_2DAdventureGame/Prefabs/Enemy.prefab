@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 4231767264126419940}
   - component: {fileID: 5198775569900683810}
   - component: {fileID: 5671450718110977712}
+  - component: {fileID: 6392747589719971800}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -183,3 +184,25 @@ MonoBehaviour:
   speed: 1
   vertical: 0
   changeTime: 3
+--- !u!95 &6392747589719971800
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 323504942130597710}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: d775ee7381116c49295ab239e2b5039d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
